@@ -14,6 +14,6 @@ I like building things where physical data meets software: sensors, weather, rad
 #### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#1340](https://github.com/areed145/fuzer/issues/1340) in [areed145/fuzer](https://github.com/areed145/fuzer)
-2. ℹ️ Assigned PR [#1433](https://github.com/areed145/fuzer/pull/1433) in [areed145/fuzer](https://github.com/areed145/fuzer)
+1. 🔒 Closed issue [#1434](https://github.com/areed145/fuzer/issues/1434) in [areed145/fuzer](https://github.com/areed145/fuzer)
+2. 🎉 Merged PR [#1435](https://github.com/areed145/fuzer/pull/1435) in [areed145/fuzer](https://github.com/areed145/fuzer)
 <!--END_SECTION:activity-->
