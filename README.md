@@ -14,6 +14,6 @@ I like building things where physical data meets software: sensors, weather, rad
 #### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#208](https://github.com/areed145/coconut-barometer/issues/208#issuecomment-7443983983) in [areed145/coconut-barometer](https://github.com/areed145/coconut-barometer)
-2. 🔒 Closed issue [#208](https://github.com/areed145/coconut-barometer/issues/208) in [areed145/coconut-barometer](https://github.com/areed145/coconut-barometer)
+1. 🎉 Merged PR [#242](https://github.com/areed145/coconut-barometer/pull/242) in [areed145/coconut-barometer](https://github.com/areed145/coconut-barometer)
+2. 💪 Opened PR [#242](https://github.com/areed145/coconut-barometer/pull/242) in [areed145/coconut-barometer](https://github.com/areed145/coconut-barometer)
 <!--END_SECTION:activity-->
