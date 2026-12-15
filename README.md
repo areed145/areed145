@@ -1,15 +1,22 @@
 ### Hi, I'm Adam 👋
 
 Petroleum engineer turned data scientist and software engineer, based in Houston, TX.
-I like building things where physical data meets software: sensors, weather, radio, and the pipelines that tie them together.
+I like building things where physical data meets software: oil and gas assets, sensors, weather, radio, and the pipelines that tie them together.
 
-- 📡 Ham radio operator **KK6GPV**: most of my side projects ingest APRS, weather, and aviation data into a home-grown MQTT / MongoDB stack
-- 🌐 Personal site: [kk6gpv.net](https://www.kk6gpv.net), where all of it ends up
-- 🛠️ Currently tinkering with [coconut-barometer](https://github.com/areed145/coconut-barometer)
+🌐 **[areed145.github.io](https://areed145.github.io/)** · 📄 **[CV](https://areed145.github.io/cv/)** · 📡 Ham radio **KK6GPV** · 🏠 **[kk6gpv.net](https://kk6gpv.net)**
+
+#### What I'm building
+
+| Project | What it is | |
+|---|---|---|
+| [**fuzer**](https://github.com/areed145/fuzer) | Asset data fusion for oil & gas: entity resolution and a dated asset graph across SAP, Maximo, PI, P&IDs and operator logs, with Claude agents on top | [docs](https://areed145.github.io/fuzer/) |
+| [**Coconut Barometer**](https://github.com/areed145/coconut-barometer) | My personal site: a Flickr library organized with a vision LLM, plus weather station, APRS and music pages | [docs](https://areed145.github.io/coconut-barometer/) · [live](https://kk6gpv.net) |
+| [**Homelab**](https://github.com/areed145/homelab-public) | A two-house smart home and homelab: Proxmox, Home Assistant, InfluxDB and Grafana, Tailscale, and an AI-written daily digest | [docs](https://areed145.github.io/homelab-public/) |
+| [**DALE! analytics**](https://github.com/areed145/dale-fantasy-analytics) | Read-only fantasy football analytics: weekly reports, power rankings and playoff odds | [dashboard](https://areed145.github.io/dale-fantasy-analytics/) |
 
 #### Tools I reach for
 
-[![Tech stack](https://skillicons.dev/icons?i=python,js,react,docker,mongodb,azure,linux,latex&perline=8)](https://skillicons.dev)
+[![Tech stack](https://skillicons.dev/icons?i=python,fastapi,postgres,mongodb,react,js,docker,azure,linux,latex&perline=10)](https://skillicons.dev)
 
 #### Recent activity
 
