@@ -21,6 +21,6 @@ I like building things where physical data meets software: oil and gas assets, s
 #### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#7](https://github.com/areed145/cv/pull/7) in [areed145/cv](https://github.com/areed145/cv)
-2. ℹ️ Assigned PR [#7](https://github.com/areed145/cv/pull/7) in [areed145/cv](https://github.com/areed145/cv)
+1. 🎉 Merged PR [#20](https://github.com/areed145/areed145.github.io/pull/20) in [areed145/areed145.github.io](https://github.com/areed145/areed145.github.io)
+2. 🎉 Merged PR [#9](https://github.com/areed145/dale-fantasy-analytics/pull/9) in [areed145/dale-fantasy-analytics](https://github.com/areed145/dale-fantasy-analytics)
 <!--END_SECTION:activity-->
