@@ -10,6 +10,7 @@ I like building things where physical data meets software: oil and gas assets, s
 | Project | What it is | |
 |---|---|---|
 | [**fuzer**](https://github.com/areed145/fuzer) | Asset data fusion for oil & gas: entity resolution and a dated asset graph across SAP, Maximo, PI, P&IDs and operator logs, with Claude agents on top | [docs](https://areed145.github.io/fuzer/) |
+| [**Sigint**](https://github.com/areed145/sigint) | Time series anomaly detection, process discovery and monitoring for PI and ADX historian data: a Python library, REST service, MCP server and CLI | [docs](https://areed145.github.io/sigint/) |
 | [**Coconut Barometer**](https://github.com/areed145/coconut-barometer) | My personal site: a Flickr library organized with a vision LLM, plus weather station, APRS and music pages | [docs](https://areed145.github.io/coconut-barometer/) · [live](https://kk6gpv.net) |
 | [**Homelab**](https://github.com/areed145/homelab-public) | A two-house smart home and homelab: Proxmox, Home Assistant, InfluxDB and Grafana, Tailscale, and an AI-written daily digest | [docs](https://areed145.github.io/homelab-public/) |
 | [**Fantasy football analytics**](https://github.com/areed145/dale-fantasy-analytics) | Read-only analytics for my Yahoo league: weekly reports, power rankings and playoff odds | [dashboard](https://areed145.github.io/dale-fantasy-analytics/) |
