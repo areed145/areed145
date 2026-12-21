@@ -36,6 +36,6 @@ I like building things where physical data meets software: oil and gas assets, s
 #### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#262](https://github.com/areed145/coconut-barometer/pull/262) in [areed145/coconut-barometer](https://github.com/areed145/coconut-barometer)
-2. ℹ️ Assigned PR [#262](https://github.com/areed145/coconut-barometer/pull/262) in [areed145/coconut-barometer](https://github.com/areed145/coconut-barometer)
+1. ℹ️ Assigned PR [#34](https://github.com/areed145/sigint/pull/34) in [areed145/sigint](https://github.com/areed145/sigint)
+2. 💪 Opened PR [#34](https://github.com/areed145/sigint/pull/34) in [areed145/sigint](https://github.com/areed145/sigint)
 <!--END_SECTION:activity-->
