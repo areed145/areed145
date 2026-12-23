@@ -36,6 +36,6 @@ I like building things where physical data meets software: oil and gas assets, s
 #### Recent activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#31](https://github.com/areed145/dispatch/pull/31) in [areed145/dispatch](https://github.com/areed145/dispatch)
-2. 💪 Opened PR [#31](https://github.com/areed145/dispatch/pull/31) in [areed145/dispatch](https://github.com/areed145/dispatch)
+1. 🔒 Closed issue [#66](https://github.com/areed145/dispatch/issues/66) in [areed145/dispatch](https://github.com/areed145/dispatch)
+2. 🎉 Merged PR [#254](https://github.com/areed145/relay/pull/254) in [areed145/relay](https://github.com/areed145/relay)
 <!--END_SECTION:activity-->
